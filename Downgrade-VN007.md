@@ -1,8 +1,8 @@
 In order to downgrade VN007+, you need the following:-
 
-VN007+ Modem (Obviously)
-Old firmware 1.9.x -> 1.10.x
-*1.12.8 firmware (Optional)
+* VN007+ Modem (Obviously)
+* Old firmware 1.9.x -> 1.10.x
+* 1.12.8 firmware (Optional)
 
 ### The Recipe
 1. Check your current firmware version
